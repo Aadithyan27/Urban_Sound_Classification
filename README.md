@@ -94,6 +94,8 @@ The final section of the notebook includes:
 
 The feature importance analysis highlights MFCC and spectral contrast features as major contributors to classification quality.
 
+![Project Screenshot](<Screenshot 2026-03-11 153623.png>)
+
 ## Explainability and Unsupervised Analysis
 
 In addition to supervised classification, the project includes two analysis components:
