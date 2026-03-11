@@ -85,14 +85,11 @@ The notebook also computes weighted F1 scores and visual model comparisons.
 
 ## Visual Analysis
 
+The figure below summarizes model performance, spectrogram structure, confusion matrix results, and the most important engineered features.
+
+![Visual analysis summary](./Screenshot%202026-03-11%20153623.png)
+
 The final section of the notebook includes:
-
-- A bar chart comparing model accuracy and F1
-- A sample mel-spectrogram
-- A Random Forest confusion matrix
-- Top feature importance rankings from the Random Forest model
-
-The feature importance analysis highlights MFCC and spectral contrast features as major contributors to classification quality.
 
 ## Explainability and Unsupervised Analysis
 
